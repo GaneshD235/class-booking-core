@@ -1,0 +1,15 @@
+# Build output
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+
+# Environment
+*.env
+application-prod.yml
+
+# OS
+.DS_Store
+Thumbs.db
